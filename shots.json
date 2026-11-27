@@ -1,0 +1,6 @@
+[
+  { "file": "1-deals.jpg", "route": "#/", "width": 1280, "height": 800, "description": "Default deal board: search, category, store and minimum-discount filters, sorting, six offers and source verdicts." },
+  { "file": "2-deal.jpg", "route": "#/deal/beats-studio-pro", "width": 1280, "height": 800, "description": "Beats Studio Pro detail with source evidence, price, reference price, check time, purchase conditions and Walmart product link." },
+  { "file": "3-deal-phone.jpg", "route": "#/", "width": 390, "height": 844, "description": "Phone deal board with search, all filter controls and a complete deal card." },
+  { "file": "4-filtered.jpg", "route": "#/?category=Audio&store=Amazon&min=30&sort=discount", "width": 1280, "height": 800, "description": "Working combined filters: Audio at Amazon with at least 30% off, sorted by biggest discount, yielding three deals." }
+]
